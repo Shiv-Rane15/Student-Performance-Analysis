@@ -1,10 +1,19 @@
-# Student-Performance-Analysis
-Python project for student marks analysis
+
 # Student Performance Analysis
+
+## Project Title
+Student Performance Data Analysis Using Python
 
 ## Project Description
 This project analyzes student academic performance
 using Python.
+
+## Objectives
+1. Calculate average marks.
+2. Analyze student performance.
+3. Assign grades.
+4. Find highest and lowest marks.
+5. Create graphical representation.
 
 ## Technologies Used
 - Python
@@ -12,17 +21,12 @@ using Python.
 - NumPy
 - Matplotlib
 
-## Features
-- Read student data from CSV
-- Calculate average marks
-- Assign grades
-- Find highest and lowest marks
-- Generate bar chart
-
-## Files
+## Project Files
 - main.py
 - student_data.csv
 
-## Author
-Shivam Rane
+## Developed By
+Chandrakant Rane
+
 TY B.Sc. Mathematics
+Sant Rawool Maharaj Mahavidyalaya, Kudal
